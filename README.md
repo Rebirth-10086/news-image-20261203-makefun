@@ -4,17 +4,20 @@
 [![rank](https://make.fun/badge/news-image-20261203/Rebirth-10086/news-image-20261203-makefun/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/Rebirth-10086/news-image-20261203-makefun/reward.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-"The Day in Brief" — a single 1024×1024 dark-magazine infographic summing up
-the world news of Thursday 3 December 2026: Russia's deadly strikes across
-Ukraine, a tanker mine strike in the Strait of Hormuz, Nepal's flood toll,
-the migrant-boat disaster off Mauritania, Israel's coalition revolt, the
-US Senate's unanimous Epstein-files vote, and bitcoin's plunge to a
-two-year low. Every story was re-verified against first-tier reporting
-(Reuters, BBC, Al Jazeera, AFP) — see [SOURCES.md](SOURCES.md). The image
-is drawn by [generate_image.py](generate_image.py) with PIL.
+"The World in One Image" — a 1024×1024 editorial poster summing up the
+world news of Thursday 3 December 2026. Four illustrations in a single
+screen-print style — searchlights over Kyiv, a tanker striking a mine in
+the Strait of Hormuz, a migrant boat alone in heavy seas, and a cracked
+bitcoin coin tumbling downhill — sit under a serif date masthead, each
+with one short headline and nothing else but a source line. The stories
+were verified against first-tier reporting (Reuters, BBC, Al Jazeera,
+AFP) — see [SOURCES.md](SOURCES.md) for every picture's reporting.
 
-This is version 2 of the entry: a new visual design (dark briefing-board
-layout instead of a newspaper front page) and re-reported sources.
+This is version 3 of the entry: after a newspaper front page (v1) and a
+dark infographic (v2), the picture is now a designed poster — illustration
+first, text kept to the date and four headlines. The illustrations live
+in [assets/](assets/); [generate_image.py](generate_image.py) composes
+them into `entry.png` with PIL.
 
 ## Run it
 

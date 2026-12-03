@@ -1,10 +1,34 @@
-# Sources — every panel of entry.png, verified 3–4 December 2026
+# Sources — every picture in entry.png, verified 3–4 December 2026
 
-Version 2 of this entry was re-reported from scratch: each item below was
-checked directly against a first-tier outlet's own 3 December 2026 reporting
-(Reuters, BBC, Al Jazeera, or the AFP wire as carried by major outlets).
-Items from the first version that rested only on aggregator morning
-briefings were dropped or re-verified.
+Version 3 of this entry is an editorial poster: four illustrations in one
+screen-print style, each telling one of the day's stories, under the date.
+The reporting is the set re-verified for version 2 — each item below was
+checked directly against a first-tier outlet's own 3 December 2026
+reporting (Reuters, BBC, Al Jazeera, or the AFP wire as carried by major
+outlets). No new story was added for this version.
+
+## Which picture tells which story
+
+- **Hero — "KYIV UNDER FIRE"** (assets/kyiv.jpg): searchlights over the
+  Kyiv skyline, the National Opera House in silhouette, strikes bursting
+  on the horizon — the Russian strikes that killed at least 21 across
+  Ukraine and damaged the German embassy and the opera house.
+- **"TANKER HITS MINE IN HORMUZ"** (assets/hormuz.jpg): a tanker in the
+  strait between the cliffs, a sea mine detonating at its bow — the
+  Revolutionary Guards' statement that a tanker hit a mine in the Strait
+  of Hormuz; Brent pushed toward $96.
+- **"224 FEARED LOST AT SEA"** (assets/boat.jpg): a small overcrowded
+  boat alone in enormous waves, one light on a far shore — the migrant
+  boat that capsized off Mauritania with 395 aboard, 224 of whom died.
+- **"BITCOIN FALLS 12%"** (assets/bitcoin.jpg): a giant cracked coin
+  tumbling down a rocky slope, smaller coins scattering — bitcoin's 12%
+  plunge to a two-year low as the crypto market fell below $2 trillion.
+
+The remaining verified stories of the day — Nepal's flood declaration,
+Israel's coalition revolt, the Senate's Epstein-files vote, Jensen
+Huang's testimony and Finland's closed helicopter probe — are documented
+below; the poster shows the four above, and the full set stands as the
+day's record this entry is built on.
 
 ## Lead — Russian strikes kill at least 21 across Ukraine
 
@@ -86,7 +110,7 @@ briefings were dropped or re-verified.
   faster post-quantum encryption upgrades.
   https://www.reuters.com/legal/government/governments-central-banks-push-encryption-upgrade-plans-ai-risks-mount-2026-12-03/
 
-## Also today (ticker)
+## Also today
 
 - **Reuters**, 3 Dec 2026: Wall Street awaited Nvidia CEO Jensen Huang's
   congressional hearing — his testimony before the Senate Banking
