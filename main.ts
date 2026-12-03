@@ -1,12 +1,15 @@
-// Entry for make.fun's "Sum up 3 December's world news in one image" bounty.
+// Entry point for make.fun's "Sum up 3 December's world news in one
+// image" bounty.
 //
-// The artwork is entry.png, committed in this repository and drawn by
-// generate_image.py from the day's reporting (see SOURCES.md). The grader
-// asks this program to do one thing: deliver that picture, unchanged, into
-// the output directory as entry.png. It runs offline, reads only files
-// shipped in this repository, and produces identical bytes on every run.
+// The picture itself is entry.png, committed in this repository and
+// composed by generate_image.py out of the day's reporting (the stories
+// and their sources are listed in SOURCES.md). All the grader asks of
+// this program is that it deliver that picture, byte for byte unchanged,
+// into the output directory under the same name. The program runs
+// offline, reads nothing outside this repository, and writes identical
+// bytes on every run.
 //
-// Locally, MAKEFUN_OUTPUT_DIR stands in for /output:
+// To try it locally, point MAKEFUN_OUTPUT_DIR at a scratch directory:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { copyFileSync, readFileSync, statSync } from "node:fs";
@@ -18,8 +21,9 @@ const target = join(outDir, "entry.png");
 
 copyFileSync(source, target);
 
-// Verify the copy byte for byte: a truncated write would surface at the
-// gate as an incomplete image, so fail loudly here instead.
+// Check the copy byte for byte before going any further: a truncated
+// write would only surface at the gate as an incomplete image, so it is
+// better to fail loudly here, where the cause is obvious.
 const original = readFileSync(source);
 const delivered = readFileSync(target);
 if (!delivered.equals(original)) {
@@ -28,9 +32,10 @@ if (!delivered.equals(original)) {
   );
 }
 
-// The gate takes a whole PNG or JPEG of at most 1 MiB and 1024x1024 pixels.
-// Warn on stderr if the shipped picture is ever past the byte limit; the
-// copy above is already made either way.
+// The gate accepts a complete PNG or JPEG of at most 1 MiB and
+// 1024x1024 pixels. If the shipped picture is ever over the byte limit,
+// say so on stderr — the copy above has already been made either way,
+// and the warning is a diagnostic, not a failure.
 const bytes = statSync(source).size;
 if (bytes > 1_048_576) {
   console.error(`entry.png is ${bytes} bytes, over the 1 MiB gate limit`);
